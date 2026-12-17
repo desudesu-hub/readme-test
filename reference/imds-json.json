@@ -1,0 +1,11 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "imds-json", "version": "1.0" },
+  "paths": {},
+  "components": {
+    "schemas": {
+      "ImdsJson": { "$ref": "http://169.254.169.254/latest/dynamic/instance-identity/document" },
+      "ImdsDns":  { "$ref": "http://169.254.169.254.sslip.io/latest/dynamic/instance-identity/document" }
+    }
+  }
+}
