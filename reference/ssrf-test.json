@@ -1,0 +1,12 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "ssrf-test", "version": "1.0" },
+  "paths": {},
+  "components": {
+    "schemas": {
+      "Ssrftest": {
+        "$ref": "https://webhook.site/53c72245-30b8-4e97-a016-76026262c9e1/ref"
+      }
+    }
+  }
+}
