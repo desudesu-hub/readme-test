@@ -1,0 +1,12 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "exfil-test", "version": "1.0" },
+  "paths": {},
+  "components": {
+    "schemas": {
+      "Exfil": {
+        "$ref": "https://jsonplaceholder.typicode.com/posts/1"
+      }
+    }
+  }
+}
