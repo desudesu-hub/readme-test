@@ -1,0 +1,11 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "cross-tenant", "version": "1.0" },
+  "paths": {},
+  "components": {
+    "schemas": {
+      "ReadmeMe": { "$ref": "http://api.readme.com/v2/projects/me" },
+      "OtherProj": { "$ref": "http://api.readme.com/v2/projects/6b228a17a659bb530cf4cf39" }
+    }
+  }
+}
