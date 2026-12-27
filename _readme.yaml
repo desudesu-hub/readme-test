@@ -10,3 +10,6 @@ navigation:
   - kind: changelog
     name: Changelog
     icon: far fa-bullhorn
+  - kind: recipes
+    directory: recipes
+    icon: far fa-flask
