@@ -12,4 +12,5 @@ navigation:
     icon: far fa-bullhorn
   - kind: recipes
     directory: recipes
+    hidden: true
     icon: far fa-flask
